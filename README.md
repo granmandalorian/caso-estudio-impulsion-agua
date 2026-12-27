@@ -28,7 +28,7 @@ La planta requiere 50 L/s de agua industrial en un punto ubicado unos 77 m sobre
 | [01-bases-tecnicas](01-bases-tecnicas) | Bases técnicas con alcance, suministros, itemizado, calidad y pago (PDF y Word) |
 | [02-planos](02-planos) | Nueve planos en Rev. A: PDF en A2 y DXF por lámina |
 | [03-visor-3d](03-visor-3d) | [Modelo 3D interactivo](https://granmandalorian.github.io/caso-estudio-impulsion-agua/03-visor-3d/) a escala real |
-| [04-formulario-economico](04-formulario-economico) | Formulario económico tipo, en blanco: itemizado, análisis de precios unitarios, mano de obra y gastos generales (Excel) |
+| [04-formulario-economico](04-formulario-economico) | Formulario económico tipo, en blanco: itemizado, análisis de precios unitarios, mano de obra, costos indirectos y gastos generales (Excel) |
 
 | Estación 1 | Rack | Estación 2 |
 | --- | --- | --- |
