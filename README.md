@@ -29,7 +29,7 @@ La planta requiere 50 L/s de agua industrial en un punto ubicado unos 77 m sobre
 | [02-planos](02-planos) | Nueve planos en Rev. A: PDF en A2 y DXF por lámina |
 | [03-visor-3d](03-visor-3d) | [Modelo 3D interactivo](https://granmandalorian.github.io/caso-estudio-impulsion-agua/03-visor-3d/) a escala real |
 | [04-formulario-economico](04-formulario-economico) | Formulario económico en dos versiones: en blanco, como se entrega en la licitación, y con fórmulas, para valorizar (Excel) |
-| [05-planificacion](05-planificacion) | Manual con el flujo para preparar la propuesta, y metodología de construcción con cuadrillas, restricciones y registro de preguntas (PDF) |
+| [05-planificacion](05-planificacion) | Manual con el flujo para preparar la propuesta, y metodología de construcción con cuadrillas, duraciones preliminares, restricciones y registro de preguntas (Word y PDF) |
 
 | Estación 1 | Rack | Estación 2 |
 | --- | --- | --- |
