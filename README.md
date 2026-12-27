@@ -2,7 +2,9 @@
 
 Caso de estudio de planificación, control y presupuestos en construcción y montaje industrial. **Proyecto ficticio: no apto para construcción.**
 
-![Vista general del proyecto](imagenes/vista-general.png)
+[![Vista general del proyecto](imagenes/vista-general.png)](https://granmandalorian.github.io/caso-estudio-impulsion-agua/03-visor-3d/)
+
+**[Abrir el modelo 3D interactivo](https://granmandalorian.github.io/caso-estudio-impulsion-agua/03-visor-3d/)**
 
 ## El proyecto
 
@@ -25,9 +27,7 @@ La planta requiere 50 L/s de agua industrial en un punto ubicado unos 77 m sobre
 | --- | --- |
 | [01-bases-tecnicas](01-bases-tecnicas) | Bases técnicas con alcance, suministros, itemizado, calidad y pago (PDF y Word) |
 | [02-planos](02-planos) | Nueve planos en Rev. A: PDF en A2 y DXF por lámina |
-| [03-visor-3d](03-visor-3d) | Modelo 3D interactivo a escala real |
-
-El visor es una página web: descarga `03-visor-3d/index.html` y ábrelo en el navegador, con conexión a internet.
+| [03-visor-3d](03-visor-3d) | [Modelo 3D interactivo](https://granmandalorian.github.io/caso-estudio-impulsion-agua/03-visor-3d/) a escala real |
 
 | Estación 1 | Rack | Estación 2 |
 | --- | --- | --- |
