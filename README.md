@@ -36,3 +36,7 @@ La planta requiere 50 L/s de agua industrial en un punto ubicado unos 77 m sobre
 ## Alcance de la ingeniería
 
 La ingeniería es conceptual y sirve como antecedente para el estudio de la propuesta. Perfiles, fundaciones y armaduras son un predimensionamiento sin cálculo estructural.
+
+## Autoría y uso de IA
+
+El caso, el trazado, el alcance y los criterios de presentación fueron definidos por el autor. Las bases técnicas, los planos y el modelo 3D se elaboraron con apoyo de IA (Claude), bajo su dirección.
